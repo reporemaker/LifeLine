@@ -122,7 +122,7 @@ Vulnerabilities that have been fixed are listed with the dates they were found a
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE).
 
 ---
 
